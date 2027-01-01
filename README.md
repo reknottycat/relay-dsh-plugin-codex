@@ -452,3 +452,8 @@ npx @deepseek-ai/dsh@0.1.6-alpha.1 plugin --profile web add relay-dsh-plugin-cod
 # Git tag alternative, after publication:
 npx @deepseek-ai/dsh@0.1.6-alpha.1 plugin --profile web add github:yangbobo2021/relay-dsh-plugin-codex#v0.2.4
 ```
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
